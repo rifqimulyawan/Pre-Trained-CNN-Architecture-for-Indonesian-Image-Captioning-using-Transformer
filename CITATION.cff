@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated publication as below."
+type: software
+title: "Pre-Trained CNN Architecture for Indonesian Image Captioning using Transformer"
+authors:
+  - family-names: Mulyawan
+    given-names: Rifqi
+  - family-names: Sunyoto
+    given-names: Andi
+  - family-names: Muhammad
+    given-names: Alva Hendi
+url: "https://github.com/rifqimulyawan/Pre-Trained-CNN-Architecture-for-Indonesian-Image-Captioning-using-Transformer"
+license: GPL-3.0
+preferred-citation:
+  type: article
+  title: "Pre-Trained CNN Architecture Analysis for Transformer-Based Indonesian Image Caption Generation Model"
+  authors:
+    - family-names: Mulyawan
+      given-names: Rifqi
+    - family-names: Sunyoto
+      given-names: Andi
+    - family-names: Muhammad
+      given-names: Alva Hendi
+  journal: "JOIV: International Journal on Informatics Visualization"
+  volume: 7
+  issue: 2
+  start: 487
+  end: 493
+  year: 2023
+  doi: "10.30630/joiv.7.2.1387"
